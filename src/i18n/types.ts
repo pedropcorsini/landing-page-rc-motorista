@@ -16,6 +16,7 @@ export type SiteContent = {
   whatsapp: {
     default: string;
     fleet: (vehicleName: string) => string;
+    quote: string;
   };
   nav: Record<SectionId, string>;
   ui: {
@@ -96,6 +97,14 @@ export type SiteContent = {
     eyebrow: string;
     title: string;
     description: string;
+  };
+  exitPopup: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    cta: string;
+    dismiss: string;
+    closeAria: string;
   };
   footer: {
     description: string;

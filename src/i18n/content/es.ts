@@ -14,6 +14,7 @@ export const es: SiteContent = {
   whatsapp: {
     default: `Hola, me gustaría reservar un traslado con ${brand}.`,
     fleet: (vehicleName) => `Hola, me gustaría consultar la disponibilidad de la categoría ${vehicleName} con ${brand}.`,
+    quote: `Hola, vengo del sitio web y me gustaría un presupuesto de ${brand}.`,
   },
   nav: {
     top: 'Inicio',
@@ -237,6 +238,14 @@ export const es: SiteContent = {
     eyebrow: 'Atención con reserva previa',
     title: '¿Listo para un desplazamiento a la altura de su agenda?',
     description: 'Hable con uno de nuestros especialistas para consultar disponibilidad, coordinar el trayecto y reservar su atención.',
+  },
+  exitPopup: {
+    eyebrow: 'Antes de irse',
+    title: 'Pida su presupuesto en 1 minuto',
+    description: 'Cuéntenos el trayecto y la fecha. Nuestro equipo responde por WhatsApp con precio y disponibilidad, sin compromiso.',
+    cta: 'Pedir presupuesto por WhatsApp',
+    dismiss: 'Ahora no',
+    closeAria: 'Cerrar',
   },
   footer: {
     description:

@@ -14,6 +14,7 @@ export const pt: SiteContent = {
   whatsapp: {
     default: `Olá, gostaria de agendar uma corrida com a ${brand}.`,
     fleet: (vehicleName) => `Olá, gostaria de consultar a disponibilidade da categoria ${vehicleName} com a ${brand}.`,
+    quote: `Olá, vim pelo site e gostaria de um orçamento com a ${brand}.`,
   },
   nav: {
     top: 'Início',
@@ -239,6 +240,14 @@ export const pt: SiteContent = {
     eyebrow: 'Atendimento sob agendamento',
     title: 'Pronto para um deslocamento à altura da sua agenda?',
     description: 'Fale com um de nossos especialistas para consultar disponibilidade, combinar trajeto e agendar seu atendimento.',
+  },
+  exitPopup: {
+    eyebrow: 'Antes de ir',
+    title: 'Peça seu orçamento em 1 minuto',
+    description: 'Conte o trajeto e a data. Nossa equipe responde pelo WhatsApp com valor e disponibilidade, sem compromisso.',
+    cta: 'Pedir orçamento no WhatsApp',
+    dismiss: 'Agora não',
+    closeAria: 'Fechar',
   },
   footer: {
     description:

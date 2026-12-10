@@ -163,6 +163,77 @@
   .scrollbar-none::-webkit-scrollbar {
     display: none;
   }
+
+  /* Pop-up de saída: folha presa embaixo no celular, cartão centralizado a partir de 640px */
+  .exit-popup {
+    width: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto 0 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    overflow-y: auto;
+  }
+
+  .exit-popup-card {
+    border-bottom-width: 0;
+    border-radius: var(--radius-card) var(--radius-card) 0 0;
+    padding-bottom: calc(var(--space-lg) + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* ::backdrop não herda as variáveis em navegadores mais antigos, por isso os valores de reserva */
+  .exit-popup::backdrop {
+    background: var(--color-scrim-soft, oklch(13.4% 0.006 262 / 0.55));
+    backdrop-filter: blur(4px);
+  }
+
+  .exit-popup[open] .exit-popup-card {
+    animation: exit-popup-sheet var(--dur-long) var(--ease-out);
+  }
+
+  .exit-popup[open]::backdrop {
+    animation: exit-popup-fade var(--dur-long, 420ms) var(--ease-out, cubic-bezier(0.16, 1, 0.3, 1));
+  }
+
+  @media (min-width: 640px) {
+    .exit-popup {
+      width: calc(100% - 2 * var(--gutter));
+      max-width: 480px;
+      max-height: calc(100% - 2 * var(--space-lg));
+      margin: auto;
+    }
+
+    .exit-popup-card {
+      border-bottom-width: 1px;
+      border-radius: var(--radius-card);
+    }
+
+    .exit-popup[open] .exit-popup-card {
+      animation-name: exit-popup-card;
+    }
+  }
+}
+
+@keyframes exit-popup-sheet {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+
+@keyframes exit-popup-card {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+}
+
+@keyframes exit-popup-fade {
+  from {
+    opacity: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -177,5 +248,10 @@
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+  }
+
+  /* ::backdrop fica de fora do seletor * acima */
+  .exit-popup::backdrop {
+    animation: none;
   }
 }

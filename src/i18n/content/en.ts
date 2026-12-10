@@ -14,6 +14,7 @@ export const en: SiteContent = {
   whatsapp: {
     default: `Hello, I would like to book a ride with ${brand}.`,
     fleet: (vehicleName) => `Hello, I would like to check the availability of the ${vehicleName} category with ${brand}.`,
+    quote: `Hello, I came from the website and would like a quote from ${brand}.`,
   },
   nav: {
     top: 'Home',
@@ -237,6 +238,14 @@ export const en: SiteContent = {
     eyebrow: 'Service by appointment',
     title: 'Ready for a ride that matches your schedule?',
     description: 'Talk to one of our specialists to check availability, plan your route and book your service.',
+  },
+  exitPopup: {
+    eyebrow: 'Before you go',
+    title: 'Get a quote in 1 minute',
+    description: 'Tell us your route and date. Our team replies on WhatsApp with price and availability, no commitment.',
+    cta: 'Request a quote on WhatsApp',
+    dismiss: 'Not now',
+    closeAria: 'Close',
   },
   footer: {
     description:

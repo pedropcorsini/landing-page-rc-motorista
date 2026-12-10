@@ -2,6 +2,7 @@ import { Analytics } from '@vercel/analytics/react';
 import { About } from './components/About';
 import { CtaBanner } from './components/CtaBanner';
 import { Differentials } from './components/Differentials';
+import { ExitIntentPopup } from './components/ExitIntentPopup';
 import { Faq } from './components/Faq';
 import { FleetShowcase } from './components/FleetShowcase';
 import { Footer } from './components/Footer';
@@ -42,6 +43,7 @@ function Page() {
       </main>
       <Footer />
       <WhatsAppFloat />
+      <ExitIntentPopup />
       <Analytics />
     </div>
   );

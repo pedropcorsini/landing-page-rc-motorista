@@ -11,6 +11,10 @@ export function buildWhatsappHref(message: string) {
   return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
 
+export function isWhatsappHref(href: string) {
+  return /^https:\/\/wa\.me\//i.test(href);
+}
+
 export type IconKey =
   | 'plane'
   | 'briefcase'
