@@ -4,7 +4,7 @@ import { site } from '../data/site';
 import { useLanguage } from '../i18n/LanguageProvider';
 
 export function About() {
-  const { t } = useLanguage();
+  const { t, whatsappHref } = useLanguage();
   const { about } = t;
 
   const facts = [
@@ -14,7 +14,9 @@ export function About() {
       key: 'phone',
       icon: <Phone aria-hidden="true" className="h-5 w-5" />,
       label: site.phoneDisplay,
-      href: site.phoneHref,
+      href: whatsappHref,
+      aria: `WhatsApp ${site.phoneDisplay}`,
+      external: true,
     },
     {
       key: 'instagram',

@@ -75,7 +75,10 @@ describe('Landing page Transporte Executivo RC', () => {
     const instagramLinks = screen.getAllByRole('link', { name: /instagram/i });
     expect(instagramLinks.some((link) => link.getAttribute('href') === 'https://www.instagram.com/transporteexecutivorc/')).toBe(true);
 
-    expect(screen.getByRole('link', { name: /telefone/i })).toHaveAttribute('href', expect.stringMatching(/^tel:\+55/));
+    const numberLinks = screen.getAllByRole('link', { name: 'WhatsApp (11) 97734-5822' });
+    expect(numberLinks).toHaveLength(3);
+    expect(numberLinks.every((link) => link.getAttribute('href')?.startsWith('https://wa.me/5511977345822'))).toBe(true);
+    expect(document.querySelector('a[href^="tel:"]')).toBeNull();
     expect(screen.getAllByText('(11) 97734-5822').length).toBeGreaterThan(0);
   });
 

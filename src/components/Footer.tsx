@@ -51,7 +51,13 @@ export function Footer() {
             <h2 className={rowTitle}>{t.footer.contactTitle}</h2>
             <ul className="space-y-1 text-[1rem] text-ink-2">
               <li>
-                <a href={site.phoneHref} className={`gap-3 ${rowLink}`}>
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`WhatsApp ${site.phoneDisplay}`}
+                  className={`gap-3 ${rowLink}`}
+                >
                   <Phone aria-hidden="true" className="h-4 w-4 text-accent" />
                   {site.phoneDisplay}
                 </a>

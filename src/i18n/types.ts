@@ -38,7 +38,6 @@ export type SiteContent = {
     instagramCta: string;
     instagramAria: string;
     whatsappAria: string;
-    phoneAria: (phone: string) => string;
     aboutImageAlt: string;
     language: string;
   };

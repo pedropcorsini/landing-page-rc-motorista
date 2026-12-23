@@ -44,8 +44,10 @@ export function CtaBanner() {
               {t.ui.instagramCta}
             </a>
             <a
-              href={site.phoneHref}
-              aria-label={t.ui.phoneAria(site.phoneDisplay)}
+              href={whatsappHref}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`WhatsApp ${site.phoneDisplay}`}
               className={`inline-flex min-h-[44px] items-center gap-2 underline decoration-transparent underline-offset-4 transition-colors hover:decoration-current ${darkFocus}`}
             >
               <Phone aria-hidden="true" className="h-4 w-4" />

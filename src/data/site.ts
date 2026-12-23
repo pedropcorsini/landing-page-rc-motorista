@@ -44,7 +44,6 @@ export const fleet: { id: FleetId; image: string }[] = [
 
 export const site = {
   phoneDisplay: '(11) 97734-5822',
-  phoneHref: 'tel:+5511977345822',
   instagramHandle: '@transporteexecutivorc',
   instagramHref: 'https://www.instagram.com/transporteexecutivorc/',
 };

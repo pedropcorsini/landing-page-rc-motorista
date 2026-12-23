@@ -43,7 +43,6 @@ export const pt: SiteContent = {
     instagramCta: 'Ver Instagram',
     instagramAria: `Instagram da ${brand}`,
     whatsappAria: `WhatsApp da ${brand}`,
-    phoneAria: (phone) => `Telefone ${phone}`,
     aboutImageAlt: `Atendimento executivo da ${brand}`,
     language: 'Idioma',
   },
