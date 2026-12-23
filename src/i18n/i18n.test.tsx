@@ -88,6 +88,6 @@ describe('Idiomas do site', () => {
     expect(screen.queryByText(/24h|24 horas|24 hours|24 horas|depoimento|testimonial|testimonio|avaliações|reviews|reseñas/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/rafael/i)).not.toBeInTheDocument();
     const whatsappLinks = screen.getAllByRole('link', { name: /whatsapp/i });
-    expect(whatsappLinks.every((link) => link.getAttribute('href')?.startsWith('https://wa.me/5511952946402?text='))).toBe(true);
+    expect(whatsappLinks.every((link) => link.getAttribute('href')?.startsWith('https://wa.me/5511977345822?text='))).toBe(true);
   });
 });

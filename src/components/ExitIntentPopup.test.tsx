@@ -108,7 +108,7 @@ describe('Pop-up de saída no computador', () => {
 
   it('não abre para quem já clicou no WhatsApp', () => {
     renderPopup(
-      <a href="https://wa.me/5511952946402" onClick={(event) => event.preventDefault()}>
+      <a href="https://wa.me/5511977345822" onClick={(event) => event.preventDefault()}>
         WhatsApp
       </a>,
     );
@@ -238,7 +238,7 @@ describe('Pop-up de saída no celular', () => {
 
   it('não abre para quem já clicou no WhatsApp', () => {
     renderPopup(
-      <a href="https://wa.me/5511952946402" onClick={(event) => event.preventDefault()}>
+      <a href="https://wa.me/5511977345822" onClick={(event) => event.preventDefault()}>
         WhatsApp
       </a>,
     );

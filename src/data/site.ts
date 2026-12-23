@@ -5,7 +5,7 @@ import vanImage from '../../images/frota/van.jpg';
 
 // Dados que não dependem de idioma. Os textos ficam em src/i18n/content.
 
-const whatsappNumber = '5511952946402';
+const whatsappNumber = '5511977345822';
 
 export function buildWhatsappHref(message: string) {
   return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
@@ -43,8 +43,8 @@ export const fleet: { id: FleetId; image: string }[] = [
 ];
 
 export const site = {
-  phoneDisplay: '(11) 95294-6402',
-  phoneHref: 'tel:+5511952946402',
+  phoneDisplay: '(11) 97734-5822',
+  phoneHref: 'tel:+5511977345822',
   instagramHandle: '@transporteexecutivorc',
   instagramHref: 'https://www.instagram.com/transporteexecutivorc/',
 };

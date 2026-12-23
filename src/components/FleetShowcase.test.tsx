@@ -71,7 +71,7 @@ describe('Opções de Mobilidade', () => {
     const link = screen.getByRole('link', { name: /consultar disponibilidade: van executiva/i });
     const href = link.getAttribute('href') ?? '';
 
-    expect(href.startsWith('https://wa.me/5511952946402?text=')).toBe(true);
+    expect(href.startsWith('https://wa.me/5511977345822?text=')).toBe(true);
     expect(decodeURIComponent(href)).toContain('categoria Van Executiva');
     expect(link).toHaveAttribute('target', '_blank');
   });
